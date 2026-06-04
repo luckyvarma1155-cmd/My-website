@@ -1,0 +1,6 @@
+{
+  "name": "love PDF",
+  "description": "Your essential, responsive workspace of PDF tools in your browser. Merge, split, compress, protect, watermark, rotate, and convert documents with ease.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
